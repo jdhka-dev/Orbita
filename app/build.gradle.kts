@@ -22,8 +22,8 @@ android {
         applicationId = "ru.orbita.diary"
         minSdk = 26
         targetSdk = 34
-        versionCode = 47
-        versionName = "3.1.0-orbita"
+        versionCode = 48
+        versionName = "3.1.1-orbita"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

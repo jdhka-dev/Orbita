@@ -48,7 +48,6 @@ val APP_FONT_OPTIONS: List<AppFontOption> = listOf(
         approxSizeLabel = "8.4 МБ"
     ),
     AppFontOption("NUNITO", "Nunito", "Мягкий округлый гротеск", R.font.nunito),
-    AppFontOption("NOTHING_NDOT", "Nothing Ndot", "Точечный матричный с кириллицей", R.font.nothing_ndot),
     AppFontOption("JETBRAINS_MONO", "JetBrains Mono", "Моноширинный терминальный", R.font.jetbrains_mono),
     AppFontOption("INTER", "Inter", "Чистый экранный гротеск", R.font.inter),
     AppFontOption(
@@ -84,7 +83,7 @@ val APP_FONT_OPTIONS: List<AppFontOption> = listOf(
 
 private val fontFamilyCache = mutableMapOf<String, FontFamily>()
 
-private val STATIC_FONT_IDS = setOf("NOTHING_NDOT", "FIRA_SANS", APP_FONT_IMPACT)
+private val STATIC_FONT_IDS = setOf("FIRA_SANS", APP_FONT_IMPACT)
 
 object AppFontPreferences {
     private const val PREFS_NAME = "mesh_expressive_font_prefs"
@@ -182,7 +181,7 @@ fun typefaceForId(context: Context, fontId: String): Typeface? {
 }
 
 fun glanceFontFamilyForId(fontId: String): androidx.glance.text.FontFamily = when (fontId) {
-    "JETBRAINS_MONO", "NOTHING_NDOT", "TEKTUR" -> androidx.glance.text.FontFamily.Monospace
+    "JETBRAINS_MONO", "TEKTUR" -> androidx.glance.text.FontFamily.Monospace
     "PLAYFAIR_DISPLAY" -> androidx.glance.text.FontFamily.Serif
     "CAVEAT" -> androidx.glance.text.FontFamily.Cursive
     else -> androidx.glance.text.FontFamily.SansSerif
